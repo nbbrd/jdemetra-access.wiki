@@ -7,5 +7,5 @@ _Note that being a pure Java library, you don't need MS Access installed in orde
 
 - [Desktop plugin](./Desktop-plugin)
 - [Cruncher extension](./Cruncher-extension)
-- [Supported file formats](#Supported-file-formats)
+- [Supported file formats](./Supported-file-formats)
 
