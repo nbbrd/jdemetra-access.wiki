@@ -1,6 +1,8 @@
 # Access extension for JDemetra+
 
-This [JDemetra+](https://github.com/jdemetra/jdemetra-app) extension is a pure java library for reading time series from [MS Access databases](https://en.wikipedia.org/wiki/Microsoft_Access).  
-It currently supports versions 2000-2019 read/write and 97 read-only.
+This [JDemetra+](https://github.com/jdemetra/jdemetra-app) extension is a pure Java library for reading/writing time series from/to [MS Access databases](https://en.wikipedia.org/wiki/Microsoft_Access).
+It handles most versions of Access and works on any Java-supported operating system.
 
-Being a pure Java library, you don't need MS Access installed in order to read Access files.
+![Browsing web service](https://github.com/nbbrd/jdemetra-access/wiki/assets/browse_file.gif)
+
+_Note that being a pure Java library, you don't need MS Access installed in order to use Access files._
